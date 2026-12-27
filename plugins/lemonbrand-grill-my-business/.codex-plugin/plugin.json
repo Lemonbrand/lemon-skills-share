@@ -1,0 +1,42 @@
+{
+  "name": "lemonbrand-grill-my-business",
+  "version": "1.0.0",
+  "description": "Ten interviews for people who run a small business. Each asks one question at a time, pushes on vague answers, and writes one finished page: a quote, a client plan, a week, a call card, posts in your own words and more.",
+  "author": {
+    "name": "Lemonbrand",
+    "email": "hello@lemonbrand.io",
+    "url": "https://www.lemonbrand.io"
+  },
+  "homepage": "https://www.lemonbrand.io/resources?utm_source=openai_plugin&utm_medium=referral&utm_campaign=grill_my_business",
+  "repository": "https://github.com/Lemonbrand/lemon-skills-share",
+  "license": "MIT",
+  "keywords": [
+    "small-business",
+    "interview",
+    "quote",
+    "sop",
+    "planning",
+    "sales",
+    "agents"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Grill My Business",
+    "shortDescription": "Answer questions, get it done",
+    "longDescription": "Ten interviews for people who run a small business. Each asks one question at a time, pushes on vague answers, and writes one finished page: a quote, a client plan, a week, a call card, posts in your own words and more.",
+    "developerName": "Lemonbrand",
+    "category": "Business & Operations",
+    "capabilities": [],
+    "websiteURL": "https://www.lemonbrand.io/resources?utm_source=openai_plugin&utm_medium=referral&utm_campaign=grill_my_business",
+    "supportURL": "https://www.lemonbrand.io/contact",
+    "privacyPolicyURL": "https://www.lemonbrand.io/privacy",
+    "termsOfServiceURL": "https://www.lemonbrand.io/terms",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png",
+    "defaultPrompt": [
+      "Grill my business and tell me what to fix first.",
+      "Interview me and write a quote for the job I'm about to describe.",
+      "Interview me about my work and turn it into posts."
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "name": "lemonbrand",
+  "interface": {
+    "displayName": "Lemonbrand"
+  },
+  "plugins": [
+    {
+      "name": "lemonbrand-grill-my-business",
+      "source": {
+        "source": "local",
+        "path": "./plugins/lemonbrand-grill-my-business"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Business & Operations"
+    },
+    {
+      "name": "lemonbrand-good-docs",
+      "source": {
+        "source": "local",
+        "path": "./plugins/lemonbrand-good-docs"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "make-brand-assets-for-me",
+      "source": {
+        "source": "local",
+        "path": "./plugins/make-brand-assets-for-me"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Creativity"
+    }
+  ]
+}

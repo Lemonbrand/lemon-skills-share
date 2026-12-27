@@ -1,0 +1,22 @@
+{
+  "name": "make-brand-assets-for-me",
+  "version": "0.2.5",
+  "description": "Show it pictures you already approve of. It writes down the look, asks what the new one is for, makes it, checks it against your examples and keeps a record.",
+  "author": {
+    "name": "Lemonbrand",
+    "email": "hello@lemonbrand.io",
+    "url": "https://www.lemonbrand.io"
+  },
+  "displayName": "Make Brand Assets For Me",
+  "homepage": "https://www.lemonbrand.io/resources/make-brand-assets-for-me?utm_source=claude_plugin&utm_medium=referral&utm_campaign=make_brand_assets_for_me",
+  "repository": "https://github.com/Lemonbrand/lemon-skills-share",
+  "license": "MIT",
+  "keywords": [
+    "brand",
+    "images",
+    "assets",
+    "design",
+    "workflow",
+    "agent-skills"
+  ]
+}

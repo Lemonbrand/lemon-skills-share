@@ -1,0 +1,23 @@
+{
+  "name": "lemonbrand-good-docs",
+  "version": "1.1.0",
+  "description": "Asks who will read it, then makes a report, proposal, one-pager or chart in your own brand. Words first, then design, then a check of every page and every number.",
+  "author": {
+    "name": "Lemonbrand",
+    "email": "hello@lemonbrand.io",
+    "url": "https://www.lemonbrand.io"
+  },
+  "displayName": "Good Docs",
+  "homepage": "https://www.lemonbrand.io/resources?utm_source=claude_plugin&utm_medium=referral&utm_campaign=good_docs",
+  "repository": "https://github.com/Lemonbrand/lemon-skills-share",
+  "license": "MIT",
+  "keywords": [
+    "documents",
+    "pdf",
+    "charts",
+    "design",
+    "checklist",
+    "proposal",
+    "report"
+  ]
+}

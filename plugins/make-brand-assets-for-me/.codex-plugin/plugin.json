@@ -1,0 +1,41 @@
+{
+  "name": "make-brand-assets-for-me",
+  "version": "0.2.5",
+  "description": "Show it pictures you already approve of. It writes down the look, asks what the new one is for, makes it, checks it against your examples and keeps a record.",
+  "author": {
+    "name": "Lemonbrand",
+    "email": "hello@lemonbrand.io",
+    "url": "https://www.lemonbrand.io"
+  },
+  "homepage": "https://www.lemonbrand.io/resources/make-brand-assets-for-me?utm_source=openai_plugin&utm_medium=referral&utm_campaign=make_brand_assets_for_me",
+  "repository": "https://github.com/Lemonbrand/lemon-skills-share",
+  "license": "MIT",
+  "keywords": [
+    "brand",
+    "images",
+    "assets",
+    "design",
+    "workflow",
+    "agent-skills"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Make Brand Assets For Me",
+    "shortDescription": "Pictures that match your brand",
+    "longDescription": "Show it pictures you already approve of. It writes down the look, asks what the new one is for, makes it, checks it against your examples and keeps a record.",
+    "developerName": "Lemonbrand",
+    "category": "Creativity",
+    "capabilities": [],
+    "websiteURL": "https://www.lemonbrand.io/resources/make-brand-assets-for-me?utm_source=openai_plugin&utm_medium=referral&utm_campaign=make_brand_assets_for_me",
+    "supportURL": "https://www.lemonbrand.io/contact",
+    "privacyPolicyURL": "https://www.lemonbrand.io/privacy",
+    "termsOfServiceURL": "https://www.lemonbrand.io/terms",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png",
+    "defaultPrompt": [
+      "Help me make my first brand asset.",
+      "Set up my brand from these approved examples.",
+      "Make the complete launch pack for this offer."
+    ]
+  }
+}

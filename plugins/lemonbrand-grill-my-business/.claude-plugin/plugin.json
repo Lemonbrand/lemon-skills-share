@@ -1,0 +1,23 @@
+{
+  "name": "lemonbrand-grill-my-business",
+  "version": "1.0.0",
+  "description": "Ten interviews for people who run a small business. Each asks one question at a time, pushes on vague answers, and writes one finished page: a quote, a client plan, a week, a call card, posts in your own words and more.",
+  "author": {
+    "name": "Lemonbrand",
+    "email": "hello@lemonbrand.io",
+    "url": "https://www.lemonbrand.io"
+  },
+  "displayName": "Grill My Business",
+  "homepage": "https://www.lemonbrand.io/resources?utm_source=claude_plugin&utm_medium=referral&utm_campaign=grill_my_business",
+  "repository": "https://github.com/Lemonbrand/lemon-skills-share",
+  "license": "MIT",
+  "keywords": [
+    "small-business",
+    "interview",
+    "quote",
+    "sop",
+    "planning",
+    "sales",
+    "agents"
+  ]
+}

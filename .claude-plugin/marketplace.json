@@ -1,0 +1,27 @@
+{
+  "name": "lemonbrand",
+  "owner": {
+    "name": "Lemonbrand",
+    "email": "hello@lemonbrand.io"
+  },
+  "metadata": {
+    "description": "Skills that interview you, then do the job."
+  },
+  "plugins": [
+    {
+      "name": "lemonbrand-grill-my-business",
+      "source": "./plugins/lemonbrand-grill-my-business",
+      "description": "Ten interviews for people who run a small business. Each asks one question at a time, pushes on vague answers, and writes one finished page: a quote, a client plan, a week, a call card, posts in your own words and more."
+    },
+    {
+      "name": "lemonbrand-good-docs",
+      "source": "./plugins/lemonbrand-good-docs",
+      "description": "Asks who will read it, then makes a report, proposal, one-pager or chart in your own brand. Words first, then design, then a check of every page and every number."
+    },
+    {
+      "name": "make-brand-assets-for-me",
+      "source": "./plugins/make-brand-assets-for-me",
+      "description": "Show it pictures you already approve of. It writes down the look, asks what the new one is for, makes it, checks it against your examples and keeps a record."
+    }
+  ]
+}
