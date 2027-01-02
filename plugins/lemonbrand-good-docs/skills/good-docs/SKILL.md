@@ -18,26 +18,28 @@ the page "looks fine": looking fine is what a wrong document does too.
 ### How to run the interview
 
 1. Read what is already here first: this chat, attached files, the project. Never ask for something you can see. Say in one line what you found.
-2. Say what they will have at the end and about how many questions it takes. Then ask the first one.
-3. Ask one question at a time and wait. If the app has a tool for asking questions, use it. Offer your best guess as the first choice when you have a reason for one.
-4. Push once on a soft answer. "Usually", "it depends" and "a few" are soft. Ask for the last time it really happened: who, when, what was said. If it is still soft, write it down as unsure and move on.
+2. Say what they will have at the end and that it takes about 15 short questions, or fewer if they say "draft it". Then ask the first one.
+3. One message asks for one thing. Then wait. No lists of questions. Where a question below says "Then:", wait for the first answer before you ask the next part. Before you send, check your message has one question mark. If the app has a tool for asking questions, use it. Offer your best guess as the first choice when you have a reason for one.
+4. Push once on a soft answer. "Usually", "it depends" and "a few" are soft. Ask for the last time it really happened, as one question. If it is still soft, write it down as unsure and move on.
 5. Skip a question they have already answered. Never repeat one.
 6. If they say "draft it", stop asking. Write the page with what you have and put [missing: what] where a fact should go.
-7. Before you write, say back what you understood in five lines or fewer and ask what is wrong. Fix it. Then write.
-8. Use their words. Never make up a name, a number, a date, a price or a result.
-9. Show the finished page, then ask one last question: "Which line would you change first?" Change it and stop.
+7. Before you write, say back what you understood in five lines or fewer and ask what is wrong. That message holds nothing else. Fix it. Then write.
+8. Use their words. Never make up a name, a number, a date, a price, a rule or a result. A number keeps the meaning it had when they said it. If nobody gave you a line on the page, write [missing: what], and never make up a step or a line to put beside it. If part of a number is missing, don't print the number as settled. One example is one example: don't write "most" or "usually" from it. The examples in this skill are not their answers.
+9. Show the finished page, then ask one last question: "Which line would you change first?" Change it, show the whole page again and stop.
 
 Don't praise answers, explain the method or list what you could do next.
 
-The questions, in order. Skip any the files already answer.
+The questions, in order. Skip any the files already answer. Always ask 1 and 4, even for a short page.
 
 1. Who will read this? One kind of person.
 2. What should they know or do after reading it?
 3. What do you have for me to work from: notes, a spreadsheet, an old version?
 4. What must stay out: names, amounts, anything they could forward?
-5. Do you have a brand card? If not: your colors, your fonts, your logo file, and three lines you wrote yourself.
+5. Do you have a brand card? If not, ask for your colors, then your fonts, then your logo file, then three lines you wrote yourself, one message each.
 6. How long should it be, and where will they open it: paper, phone, email?
 
+Show the full words of the page in the chat every time it is finished or changed, even when the export fails. A
+line you wrote yourself, with no source, gets [missing: check this] on the page.
 ## 0. The brand card (once, then reuse)
 
 Before the first document, find or make the brand card: a short file that says how this

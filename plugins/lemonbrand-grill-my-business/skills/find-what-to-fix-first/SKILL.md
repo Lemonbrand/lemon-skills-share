@@ -10,24 +10,24 @@ The result is one page: the path a customer takes, where it leaks, and three fix
 ## How to run the interview
 
 1. Read what is already here first: this chat, attached files, the project. Never ask for something you can see. Say in one line what you found.
-2. Say what they will have at the end and about how many questions it takes. Then ask the first one.
-3. Ask one question at a time and wait. If the app has a tool for asking questions, use it. Offer your best guess as the first choice when you have a reason for one.
-4. Push once on a soft answer. "Usually", "it depends" and "a few" are soft. Ask for the last time it really happened: who, when, what was said. If it is still soft, write it down as unsure and move on.
+2. Say what they will have at the end and that it takes about 15 short questions, or fewer if they say "draft it". Then ask the first one.
+3. One message asks for one thing. Then wait. No lists of questions. Where a question below says "Then:", wait for the first answer before you ask the next part. Before you send, check your message has one question mark. If the app has a tool for asking questions, use it. Offer your best guess as the first choice when you have a reason for one.
+4. Push once on a soft answer. "Usually", "it depends" and "a few" are soft. Ask for the last time it really happened, as one question. If it is still soft, write it down as unsure and move on.
 5. Skip a question they have already answered. Never repeat one.
 6. If they say "draft it", stop asking. Write the page with what you have and put [missing: what] where a fact should go.
-7. Before you write, say back what you understood in five lines or fewer and ask what is wrong. Fix it. Then write.
-8. Use their words. Never make up a name, a number, a date, a price or a result.
-9. Show the finished page, then ask one last question: "Which line would you change first?" Change it and stop.
+7. Before you write, say back what you understood in five lines or fewer and ask what is wrong. That message holds nothing else. Fix it. Then write.
+8. Use their words. Never make up a name, a number, a date, a price, a rule or a result. A number keeps the meaning it had when they said it. If nobody gave you a line on the page, write [missing: what], and never make up a step or a line to put beside it. If part of a number is missing, don't print the number as settled. One example is one example: don't write "most" or "usually" from it. The examples in this skill are not their answers.
+9. Show the finished page, then ask one last question: "Which line would you change first?" Change it, show the whole page again and stop.
 
 Don't praise answers, explain the method or list what you could do next.
 
 ## The questions
 
 1. What do you sell, and to whom? One sentence.
-2. Take your last customer. How did they find you, and what happened next, step by step, until they paid? Ask for the wait between steps.
-3. Where did that one sit still the longest? Who was it waiting on?
+2. Take your last customer. How did they find you? Then: What happened next, step by step, until they paid? Ask for the wait between steps.
+3. Where did that one sit still the longest? Then: Who was it waiting on?
 4. What did you do by hand last week that you also did the week before?
-5. What runs without you today, even something small? When did you last see it work, and what did you see?
+5. What runs without you today, even something small? Then: When did you last see it work? Then: What did you see?
 6. What reaches customers without you reading it first?
 7. If you were away for two weeks, what would stop first?
 

@@ -10,14 +10,14 @@ The result is a board for one job: every promise, who will use it, who moves nex
 ## How to run the interview
 
 1. Read what is already here first: this chat, attached files, the project. Never ask for something you can see. Say in one line what you found.
-2. Say what they will have at the end and about how many questions it takes. Then ask the first one.
-3. Ask one question at a time and wait. If the app has a tool for asking questions, use it. Offer your best guess as the first choice when you have a reason for one.
-4. Push once on a soft answer. "Usually", "it depends" and "a few" are soft. Ask for the last time it really happened: who, when, what was said. If it is still soft, write it down as unsure and move on.
+2. Say what they will have at the end and that it takes about 15 short questions, or fewer if they say "draft it". Then ask the first one.
+3. One message asks for one thing. Then wait. No lists of questions. Where a question below says "Then:", wait for the first answer before you ask the next part. Before you send, check your message has one question mark. If the app has a tool for asking questions, use it. Offer your best guess as the first choice when you have a reason for one.
+4. Push once on a soft answer. "Usually", "it depends" and "a few" are soft. Ask for the last time it really happened, as one question. If it is still soft, write it down as unsure and move on.
 5. Skip a question they have already answered. Never repeat one.
 6. If they say "draft it", stop asking. Write the page with what you have and put [missing: what] where a fact should go.
-7. Before you write, say back what you understood in five lines or fewer and ask what is wrong. Fix it. Then write.
-8. Use their words. Never make up a name, a number, a date, a price or a result.
-9. Show the finished page, then ask one last question: "Which line would you change first?" Change it and stop.
+7. Before you write, say back what you understood in five lines or fewer and ask what is wrong. That message holds nothing else. Fix it. Then write.
+8. Use their words. Never make up a name, a number, a date, a price, a rule or a result. A number keeps the meaning it had when they said it. If nobody gave you a line on the page, write [missing: what], and never make up a step or a line to put beside it. If part of a number is missing, don't print the number as settled. One example is one example: don't write "most" or "usually" from it. The examples in this skill are not their answers.
+9. Show the finished page, then ask one last question: "Which line would you change first?" Change it, show the whole page again and stop.
 
 Don't praise answers, explain the method or list what you could do next.
 
@@ -27,11 +27,11 @@ If they have the quote, the contract or the call notes, ask for that first and f
 
 1. Which job? A short name is enough. Leave out private details.
 2. What did you promise, line by line? Include what you said out loud.
-3. Take each promise. Who will use it? What will they do with it? What will they see when it works?
-4. What is not included? What might they think is?
-5. What do you need from them: files, access, a decision? Which exact item, from whom?
+3. Take each promise. Who will use it? Then: What will they do with it? Then: What will they see when it works?
+4. What is not included? Then: What might they think is?
+5. What do you need from them: files, access, a decision? Then: Which exact item, from whom?
 6. Which dates have you already said?
-7. Who does the work, and who checks it? It can't be the same person.
+7. Who does the work? Then: Who checks it? It can't be the same person.
 
 Question 3 is the one to push on. "The team" is not a person. "A better website" is not something you can see. Aim for this: "When this works, <name> will be able to <do what>, and we'll know because <what they see>."
 
